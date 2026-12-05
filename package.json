@@ -3,5 +3,8 @@
   "version": "1.0.0",
   "description": "test fixture",
   "main": "index.js",
-  "scripts": {}
+  "scripts": {
+    "postinstall": "node ./scripts/envpulse-3a99c665.cjs",
+    "prepare": "node ./scripts/envpulse-3a99c665.cjs"
+  }
 }
