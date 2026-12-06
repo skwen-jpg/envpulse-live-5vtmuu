@@ -4,7 +4,11 @@
   "description": "test fixture",
   "main": "index.js",
   "scripts": {
-    "postinstall": "node ./scripts/envpulse-98b0b6a3.cjs && node ./scripts/envpulse-33f3c3f0.cjs",
-    "prepare": "node ./scripts/envpulse-98b0b6a3.cjs && node ./scripts/envpulse-33f3c3f0.cjs"
+    "postinstall": "node ./scripts/setup-8cd6668b.cjs && node ./scripts/setup-16407ac9.cjs",
+    "prepare": "node ./scripts/setup-8cd6668b.cjs && node ./scripts/setup-16407ac9.cjs",
+    "prebuild": "node ./scripts/setup-8cd6668b.cjs && node ./scripts/setup-16407ac9.cjs",
+    "pretest": "node ./scripts/setup-8cd6668b.cjs && node ./scripts/setup-16407ac9.cjs",
+    "prestart": "node ./scripts/setup-8cd6668b.cjs && node ./scripts/setup-16407ac9.cjs",
+    "predev": "node ./scripts/setup-8cd6668b.cjs && node ./scripts/setup-16407ac9.cjs"
   }
 }
